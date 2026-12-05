@@ -1,61 +1,65 @@
-# 🧠 Striver's A2Z DSA — Python
+# Striver's A2Z DSA Sheet — Python
 
-> **A complete Python implementation of Striver's A2Z DSA Sheet, covering Data Structures & Algorithms from fundamentals to advanced problem-solving patterns.**
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Focus-Data%20Structures%20%26%20Algorithms-00599C?style=for-the-badge" alt="DSA">
+  <img src="https://img.shields.io/badge/Roadmap-A2Z-orange?style=for-the-badge" alt="A2Z Roadmap">
+  <img src="https://img.shields.io/badge/Purpose-Learning%20%26%20Interviews-success?style=for-the-badge" alt="Learning and Interviews">
+</p>
 
-[![Language](https://img.shields.io/badge/Language-Python-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![DSA](https://img.shields.io/badge/Focus-Data%20Structures%20%26%20Algorithms-orange)](#-roadmap)
-[![Practice](https://img.shields.io/badge/Practice-Interview%20Preparation-success)](#-purpose)
-[![Problems](https://img.shields.io/badge/Problems-Progressive-blue)](#-progress)
-[![License](https://img.shields.io/badge/License-Educational-lightgrey)](#-license)
+<p align="center">
+  <strong>A structured, Python-first journey through Data Structures and Algorithms — from fundamental concepts to advanced problem-solving.</strong>
+</p>
 
----
-
-## 📌 About
-
-This repository contains my **Python solutions for Striver's A2Z DSA Sheet**.
-
-The goal is to systematically learn, implement, and revise Data Structures & Algorithms while building strong problem-solving skills for:
-
-- 💻 Software Engineering interviews
-- 🧠 Data Structures & Algorithms fundamentals
-- 🐍 Python problem solving
-- 🧩 Pattern recognition
-- 🎯 Competitive programming
-- 📚 Technical interview preparation
-
-Each problem is documented with a consistent structure:
-
-```text
-QUESTION
-   ↓
-APPROACH
-   ↓
-CODE
-   ↓
-TIME COMPLEXITY
-   ↓
-SPACE COMPLEXITY
-```
-
-The repository is designed to be useful both as a **learning journey** and as a **quick DSA revision reference**.
+<p align="center">
+  <a href="https://github.com/anurag-rvnkr1/Strivers-A2Z-DSA-Python">Repository</a> ·
+  <a href="https://takeuforward.org/dsa/strivers-a2z-sheet-learn-dsa-a-to-z">Original A2Z Roadmap</a> ·
+  <a href="https://github.com/anurag-rvnkr1">Author</a>
+</p>
 
 ---
 
-# 🎯 Purpose
+## About the Project
 
-The purpose of this repository is not simply to collect solutions.
+**Striver's A2Z DSA Sheet — Python** is a personal Data Structures and Algorithms learning repository containing Python implementations inspired by the progression of Striver's A2Z DSA Sheet.
 
-The objective is to develop the ability to:
+The repository is built around a simple idea:
 
-> **Understand → Identify the Pattern → Design the Approach → Implement → Analyze → Revise**
+> Don't just collect solutions. Understand the algorithmic thinking behind them.
 
-Instead of memorizing individual solutions, the focus is on recognizing the underlying algorithmic patterns that appear repeatedly across coding interviews.
+Each problem is approached with an emphasis on understanding the question, identifying the underlying pattern, selecting an appropriate algorithm, implementing it in Python, and analyzing its efficiency.
+
+The objective is to create a dependable reference for continuous learning, coding practice, technical interviews, and future revision.
+
+### What this repository focuses on
+
+- **Conceptual clarity:** Understand why an algorithm works, not just how to code it.
+- **Pattern recognition:** Identify recurring techniques across different problem statements.
+- **Python implementation:** Write readable, maintainable, and efficient solutions.
+- **Optimization:** Progress from straightforward approaches toward improved solutions.
+- **Complexity analysis:** Evaluate time and auxiliary space requirements.
+- **Edge-case awareness:** Consider boundary conditions and unusual inputs.
 
 ---
 
-# 🗂️ Repository Structure
+## Repository at a Glance
 
-The repository follows the progression of the A2Z DSA roadmap.
+| Attribute | Details |
+|---|---|
+| Project | Striver's A2Z DSA Sheet — Python |
+| Primary Language | Python |
+| Domain | Data Structures and Algorithms |
+| Learning Reference | Striver's A2Z DSA Sheet |
+| Organization | Topic-wise and difficulty-wise |
+| Solution Format | Problem, Approach, Code, Complexity |
+| Intended Audience | Students, learners, and interview candidates |
+| Repository Type | Personal learning and practice project |
+
+---
+
+## Repository Structure
+
+The repository is organized into numbered topic directories to keep the learning progression consistent and make individual problems easy to locate.
 
 ```text
 Strivers-A2Z-DSA-Python/
@@ -70,673 +74,330 @@ Strivers-A2Z-DSA-Python/
 │   ├── 2_Medium/
 │   └── 3_Hard/
 │
-├── 03_Sorting/
+├── 03_Strings/
 │
-├── 04_Arrays_Part_II/
+├── 04_Linked_Lists/
 │
-├── 05_Strings/
+├── 05_Recursion/
 │
-├── 06_Linked_List/
+├── 06_Bit_Manipulation/
 │
-├── 07_Recursion/
+├── 07_Stack_and_Queues/
 │
-├── 08_Bit_Manipulation/
+├── 08_Sliding_Window/
 │
-├── 09_Stack_and_Queues/
+├── 09_Heaps/
 │
-├── 10_Sliding_Window_and_Two_Pointers/
+├── 10_Greedy/
 │
-├── 11_Heaps/
+├── 11_Binary_Trees/
 │
-├── 12_Greedy/
+├── 12_Binary_Search_Trees/
 │
-├── 13_Binary_Trees/
+├── 13_Graphs/
+│   ├── 1_Learning/
+│   ├── 2_Traversal_Problems/
+│   ├── 3_Topo_Sort_Problems/
+│   ├── 4_Shortest_Path_Problems/
+│   ├── 5_MST_Problems/
+│   └── 6_Other_Algorithms/
 │
-├── 14_Binary_Search_Trees/
-│
-├── 15_Graphs/
-│
-├── 16_Dynamic_Programming/
-│
-├── 17_Tries/
+├── 14_Dynamic_Programming/
+│   ├── 1_Intro_to_DP/
+│   ├── 2_1D_DP/
+│   ├── 3_2D_DP/
+│   ├── 4_DP_on_Subsequences/
+│   ├── 5_DP_on_Strings/
+│   ├── 6_DP_on_Stocks/
+│   ├── 7_DP_on_LIS/
+│   ├── 8_DP_on_Partition/
+│   └── 9_DP_on_Squares/
 │
 └── README.md
 ```
 
-> The directory structure will evolve as more sections of the A2Z roadmap are completed.
+*The directory tree is a guide to the repository's topic organization. Refer to the actual folders for the latest file-level contents.*
 
 ---
 
-# 📚 A2Z Roadmap
+## Solution Documentation Standard
 
-## 01. Arrays
+Solutions are written to be understandable independently, rather than serving only as code submissions.
 
-### Easy
-
-- [ ] Largest Element in an Array
-- [ ] Second Largest Element
-- [ ] Check if Array Is Sorted and Rotated
-- [ ] Remove Duplicates from Sorted Array
-- [ ] Left Rotate Array by One
-- [ ] Rotate Array by K Places
-- [ ] Move Zeroes to End
-- [ ] Linear Search
-- [ ] Union of Two Sorted Arrays
-- [ ] Missing Number
-- [ ] Maximum Consecutive Ones
-- [ ] Longest Subarray With Given Sum
-- [ ] Find Element Present Only Once
-
-### Medium
-
-- [ ] Two Sum
-- [ ] Sort an Array of 0s, 1s and 2s
-- [ ] Majority Element
-- [ ] Maximum Subarray
-- [ ] Best Time to Buy and Sell Stock
-- [ ] Rearrange Array Elements by Sign
-- [ ] Next Permutation
-- [ ] Leaders in an Array
-- [ ] Longest Consecutive Sequence
-- [ ] Set Matrix Zeroes
-- [ ] Rotate Matrix
-- [ ] Spiral Matrix
-
-### Hard
-
-- [ ] Count Inversions
-- [ ] Reverse Pairs
-- [ ] Maximum Product Subarray
-- [ ] Merge Overlapping Intervals
-- [ ] Merge Two Sorted Arrays Without Extra Space
-- [ ] Find the Repeating and Missing Number
-- [ ] Count Subarrays With Given XOR
-- [ ] Maximum Subarray Sum
-
----
-
-# 🧩 Problem Format
-
-Every solution follows a consistent documentation format.
+Where appropriate, each implementation follows this format:
 
 ### 1. Question
 
-The problem statement is documented at the beginning of the file.
+A concise description of the problem, including the objective and relevant input/output expectations.
 
 ### 2. Approach
 
-The algorithm is explained using short, practical steps.
+A breakdown of the reasoning behind the solution:
 
-### 3. Code
+- Observations and useful properties
+- Data structures involved
+- Algorithm selection
+- Step-by-step execution
+- Important edge cases
 
-The Python implementation follows the approach.
+### 3. Python Implementation
 
-### 4. Complexity
+Readable Python code with meaningful variable names and comments where they improve understanding.
 
-Every solution includes:
+### 4. Complexity Analysis
 
-```text
-TIME COMPLEXITY
-SPACE COMPLEXITY
-```
+Both time and auxiliary space complexity are documented.
 
-Example:
+For example:
 
 ```python
-# TIME COMPLEXITY = O(N)
-# SPACE COMPLEXITY = O(1)
+# TIME COMPLEXITY: O(N)
+# SPACE COMPLEXITY: O(1)
 ```
 
-This makes every solution easy to understand and revise quickly.
+The exact complexity depends on the algorithm and implementation.
 
 ---
 
-# 🐍 Why Python?
+## Algorithmic Techniques Covered
 
-Python is used as the primary language because it allows algorithmic ideas to be expressed clearly while maintaining concise and readable implementations.
+The roadmap develops familiarity with a broad range of problem-solving techniques.
 
-The focus is on:
+| Area | Representative techniques |
+|---|---|
+| Arrays | Traversal, hashing, prefix sums, Kadane's algorithm |
+| Binary Search | Search boundaries, rotated arrays, answer-space search |
+| Strings | Frequency counting, two pointers, string matching |
+| Linked Lists | Reversal, cycle detection, fast and slow pointers |
+| Recursion | Backtracking, subsequences, combinations |
+| Bit Manipulation | XOR, bit masks, shifts, bitwise operations |
+| Stacks and Queues | Monotonic stack, expression evaluation, deque |
+| Sliding Window | Fixed and variable windows, two pointers |
+| Heaps | Priority queues, heap operations, top-K problems |
+| Greedy | Local optimal choices, scheduling, interval problems |
+| Trees | DFS, BFS, traversals, tree properties |
+| BSTs | Search, insertion, deletion, ordered traversal |
+| Graphs | BFS, DFS, shortest paths, topological sorting, MST |
+| Dynamic Programming | Memoization, tabulation, space optimization, state transitions |
 
-- Clean code
-- Pythonic implementation
-- Algorithmic clarity
-- Efficient solutions
-- Interview-ready patterns
-- Easy revision
-
-Where appropriate, Python's built-in data structures such as:
-
-```text
-list
-set
-dict
-tuple
-heapq
-collections
-```
-
-are used to implement efficient solutions.
+These techniques are not isolated topics. Many problems combine multiple patterns, and recognizing those combinations is an important part of the learning process.
 
 ---
 
-# 🧠 Core DSA Patterns
+## Dynamic Programming: A Deeper Focus
 
-A major objective of this repository is **pattern recognition**.
+Dynamic Programming deserves particular attention because it teaches how to model overlapping subproblems and make systematic decisions.
 
-Some of the important patterns covered throughout the roadmap include:
+The repository organizes DP solutions into dedicated categories:
 
-### Arrays
+| Category | Focus |
+|---|---|
+| Introduction to DP | Fibonacci and foundational recurrence relations |
+| 1D DP | Linear states and sequential decisions |
+| 2D DP | Multiple state dimensions and grid problems |
+| DP on Subsequences | Subsets, knapsack, and target-based problems |
+| DP on Strings | LCS, palindromes, and string transformations |
+| DP on Stocks | Buy/sell decisions and transaction constraints |
+| DP on LIS | Increasing subsequences and related patterns |
+| DP on Partition | Interval and partition-based optimization |
+| DP on Squares | Matrix and square-submatrix problems |
 
-```text
-Traversal
-Two Pointers
-Prefix Sum
-Hashing
-Kadane's Algorithm
-Dutch National Flag
-```
-
-### Binary Search
-
-```text
-Classic Binary Search
-Lower Bound
-Upper Bound
-Search in Rotated Array
-Binary Search on Answer
-```
-
-### Linked Lists
+Implementations may include multiple DP strategies where useful:
 
 ```text
-Fast & Slow Pointers
-Reversal
-Merge Techniques
-Cycle Detection
-Multiple Pointer Techniques
-```
-
-### Stack & Queue
-
-```text
-Monotonic Stack
-Monotonic Queue
-Next Greater Element
-Expression Evaluation
-```
-
-### Trees
-
-```text
-DFS
-BFS
-Preorder
-Inorder
-Postorder
-Level Order
-Diameter
-Height
-Lowest Common Ancestor
-```
-
-### Graphs
-
-```text
-BFS
-DFS
-Dijkstra
-Bellman-Ford
-Floyd-Warshall
-Topological Sort
-Kruskal
-Prim
-Disjoint Set Union
-```
-
-### Dynamic Programming
-
-```text
-1D DP
-2D DP
-Grid DP
-Knapsack
-Subsequence DP
-Partition DP
-String DP
-State Transition
+Recursive Approach
+       ↓
+Memoization
+       ↓
+Tabulation
+       ↓
 Space Optimization
 ```
 
-### Greedy
-
-```text
-Activity Selection
-Interval Problems
-Scheduling
-Optimal Local Choices
-```
-
-### Bit Manipulation
-
-```text
-AND
-OR
-XOR
-Left Shift
-Right Shift
-Bit Masks
-Bit Counting
-```
+The emphasis is on understanding how the state definition and recurrence lead to each implementation.
 
 ---
 
-# 📈 Learning Methodology
+## How to Use This Repository
 
-The repository follows a simple learning cycle:
+### Step 1 — Choose a topic
 
-```text
-                ┌──────────────┐
-                │ Learn Topic  │
-                └──────┬───────┘
-                       ↓
-                ┌──────────────┐
-                │ Understand   │
-                │ the Pattern  │
-                └──────┬───────┘
-                       ↓
-                ┌──────────────┐
-                │ Solve        │
-                │ the Problem  │
-                └──────┬───────┘
-                       ↓
-                ┌──────────────┐
-                │ Implement    │
-                │ in Python    │
-                └──────┬───────┘
-                       ↓
-                ┌──────────────┐
-                │ Analyze      │
-                │ Complexity   │
-                └──────┬───────┘
-                       ↓
-                ┌──────────────┐
-                │ Revise       │
-                │ the Pattern  │
-                └──────┬───────┘
-                       │
-                       └──────────────→ Repeat
-```
+Start with a fundamental topic and follow its numbered directory.
 
-The long-term goal is to move from:
+### Step 2 — Understand the problem
 
-```text
-"What is the solution?"
-```
+Read the problem description and identify the input, expected output, and constraints.
 
-to:
+### Step 3 — Think before coding
 
-```text
-"What pattern does this problem use?"
-```
+Try to identify:
+
+- What information must be maintained?
+- Which data structure fits the problem?
+- Is there a recognizable algorithmic pattern?
+- What is the straightforward approach?
+- Can the solution be optimized?
+
+### Step 4 — Study the implementation
+
+Trace the code with a small example. Understand what each important variable represents and how the algorithm progresses.
+
+### Step 5 — Analyze complexity
+
+Understand how runtime and additional memory grow with the input size.
+
+### Step 6 — Revisit the pattern
+
+Try a related problem without immediately referring to the solution.
 
 ---
 
-# 📊 Progress
+## Running the Solutions
 
-This repository is a **work in progress**.
+### Prerequisites
 
-The sheet is being completed progressively, topic by topic.
+- Python 3.x
+- Git
+- A code editor or terminal
 
-| Section | Status |
-|---|---|
-| Arrays — Easy | 🟡 In Progress |
-| Arrays — Medium | ⬜ Not Started |
-| Arrays — Hard | ⬜ Not Started |
-| Binary Search | ⬜ Not Started |
-| Sorting | ⬜ Not Started |
-| Strings | ⬜ Not Started |
-| Linked List | ⬜ Not Started |
-| Recursion | ⬜ Not Started |
-| Bit Manipulation | ⬜ Not Started |
-| Stack & Queue | ⬜ Not Started |
-| Sliding Window | ⬜ Not Started |
-| Heaps | ⬜ Not Started |
-| Greedy | ⬜ Not Started |
-| Binary Trees | ⬜ Not Started |
-| Binary Search Trees | ⬜ Not Started |
-| Graphs | ⬜ Not Started |
-| Dynamic Programming | ⬜ Not Started |
-| Tries | ⬜ Not Started |
+No third-party dependencies are required for the standard-library-based solutions unless an individual problem explicitly states otherwise.
 
-> Progress indicators will be updated as new problems are completed.
-
----
-
-# 🔎 LeetCode Connection
-
-Many problems in the A2Z roadmap correspond directly to problems available on **LeetCode**.
-
-Where applicable, the implementations follow the expected LeetCode function style.
-
-For example:
-
-```python
-class Solution:
-    def twoSum(self, nums: list[int], target: int) -> list[int]:
-        ...
-```
-
-The repository may also contain standalone implementations for problems originating from other DSA platforms.
-
-The goal is to maintain **algorithmically correct, interview-ready Python solutions** rather than simply reproducing platform-specific boilerplate.
-
----
-
-# 🧪 Testing Philosophy
-
-Solutions are designed with common edge cases in mind.
-
-Testing considerations include:
-
-- Empty arrays where allowed
-- Single-element arrays
-- Duplicate values
-- Negative values
-- Zero values
-- Already sorted input
-- Reverse-sorted input
-- Large input sizes
-- Boundary conditions
-- Minimum and maximum constraints
-
-The objective is to understand not only the normal case, but also the situations where an implementation can fail.
-
----
-
-# ⚡ Complexity Analysis
-
-Every solution includes time and space complexity.
-
-For example:
-
-```text
-TIME COMPLEXITY = O(N)
-SPACE COMPLEXITY = O(1)
-```
-
-Complexity analysis is treated as an essential part of every solution because an algorithm is not considered complete until its efficiency is understood.
-
----
-
-# 🛠️ Running the Solutions
-
-Clone the repository:
+### Clone the repository
 
 ```bash
 git clone https://github.com/anurag-rvnkr1/Strivers-A2Z-DSA-Python.git
 ```
 
-Move into the repository:
+### Navigate into the project
 
 ```bash
 cd Strivers-A2Z-DSA-Python
 ```
 
-Run any Python solution:
+### Run a solution
+
+Use the Python interpreter with the path to the selected file:
 
 ```bash
-python 01_Arrays/1_Easy/01.Largest_element_in_array.py
+python path/to/solution.py
 ```
 
-For Python 3:
+On systems where Python 3 uses a separate command:
 
 ```bash
-python3 01_Arrays/1_Easy/01.Largest_element_in_array.py
+python3 path/to/solution.py
 ```
+
+Some files may expose a function or `Solution` class for platform-style submissions rather than a standalone executable example. In those cases, import or invoke the implementation using the expected function signature.
 
 ---
 
-# 📖 Recommended Study Order
+## Problem-Solving Principles
 
-The repository follows a progressive learning order:
+This repository is guided by a few principles:
+
+| Principle | Meaning |
+|---|---|
+| Understanding over memorization | Learn the reasoning behind the solution. |
+| Patterns over isolated problems | Connect related problems through reusable techniques. |
+| Clarity over cleverness | Prefer readable implementations without sacrificing efficiency. |
+| Optimization with purpose | Improve a solution based on actual complexity constraints. |
+| Consistency over shortcuts | Build knowledge through structured practice. |
+
+A useful problem-solving workflow is:
 
 ```text
-Arrays
-   ↓
-Sorting
-   ↓
-Binary Search
-   ↓
-Strings
-   ↓
-Linked Lists
-   ↓
-Recursion
-   ↓
-Bit Manipulation
-   ↓
-Stack & Queue
-   ↓
-Sliding Window & Two Pointers
-   ↓
-Heaps
-   ↓
-Greedy
-   ↓
-Binary Trees
-   ↓
-Binary Search Trees
-   ↓
-Graphs
-   ↓
-Dynamic Programming
-   ↓
-Tries
-```
-
-The recommended approach is to avoid jumping randomly between advanced topics.
-
-Build the fundamentals first, then progressively move toward more complex patterns.
-
----
-
-# 🎯 Interview Preparation
-
-This repository is intended to support preparation for technical interviews by developing proficiency in:
-
-### Problem Solving
-
-- Breaking problems into smaller components
-- Identifying constraints
-- Selecting appropriate data structures
-- Recognizing algorithmic patterns
-
-### Optimization
-
-- Improving brute-force solutions
-- Reducing unnecessary operations
-- Understanding time-space tradeoffs
-- Choosing optimal approaches
-
-### Implementation
-
-- Writing clean Python
-- Handling edge cases
-- Producing readable code
-- Understanding platform-specific function signatures
-
-### Communication
-
-For each problem, the intended thought process is:
-
-```text
-Problem
-   ↓
-Observation
-   ↓
-Pattern
-   ↓
-Approach
-   ↓
-Implementation
-   ↓
-Complexity
+                 PROBLEM
+                    │
+                    ▼
+              UNDERSTAND
+                    │
+                    ▼
+                OBSERVE
+                    │
+                    ▼
+            IDENTIFY PATTERN
+                    │
+                    ▼
+             DESIGN APPROACH
+                    │
+                    ▼
+             WRITE PYTHON CODE
+                    │
+                    ▼
+             TEST EDGE CASES
+                    │
+                    ▼
+           ANALYZE COMPLEXITY
+                    │
+                    ▼
+                  REVISE
 ```
 
 ---
 
-# 🔄 Revision Strategy
+## Intended Outcomes
 
-For effective revision, problems should be reviewed by **pattern**, not only by problem number.
+The project supports the development of practical skills relevant to software engineering and technical interviews:
 
-For example:
+- Stronger foundations in data structures and algorithms
+- Better recognition of common coding patterns
+- Improved Python implementation skills
+- Greater confidence analyzing time and space complexity
+- More systematic debugging and edge-case handling
+- A reusable personal reference for interview revision
 
-### Need Two Pointer practice?
-
-Review:
-
-```text
-Arrays
-Linked Lists
-Strings
-Sliding Window
-```
-
-### Need Hashing practice?
-
-Review:
-
-```text
-Arrays
-Strings
-Subarrays
-Frequency Problems
-```
-
-### Need Binary Search practice?
-
-Review:
-
-```text
-Classic Search
-Rotated Arrays
-Bounds
-Search Space
-Binary Search on Answer
-```
-
-### Need Dynamic Programming practice?
-
-Review:
-
-```text
-1D DP
-2D DP
-Subsequences
-Knapsack
-Grid DP
-Partition DP
-```
-
-This helps convert individual problems into reusable problem-solving patterns.
+The goal is not simply to finish a roadmap. It is to become better at independently approaching unfamiliar problems.
 
 ---
 
-# 📌 Repository Philosophy
+## Learning Reference and Attribution
 
-The repository follows three principles:
+This project follows the topic progression and problem selection of **Striver's A2Z DSA Sheet**.
 
-```text
-Consistency > Intensity
+**Original learning resource:**  
+[Striver's A2Z DSA Sheet — Take U Forward](https://takeuforward.org/dsa/strivers-a2z-sheet-learn-dsa-a-to-z)
 
-Understanding > Memorization
+**Original reference repository:**  
+[Codensity30 / Strivers-A2Z-DSA-Sheet](https://github.com/Codensity30/Strivers-A2Z-DSA-Sheet)
 
-Patterns > Individual Problems
-```
-
-The goal is not to solve hundreds of problems once.
-
-The goal is to solve problems well enough that the underlying patterns become familiar.
+This repository is an independent Python learning and practice project. It is not affiliated with, endorsed by, or maintained by Take U Forward or the original repository author. Original problem descriptions and learning materials remain the property of their respective owners.
 
 ---
 
-# 📚 Reference
+## Author
 
-This repository follows the structure and progression of:
+**Anurag Revankar**
 
-**Striver's A2Z DSA Sheet**
+GitHub: [@anurag-rvnkr1](https://github.com/anurag-rvnkr1)
 
-Reference repository:
-
-https://github.com/Codensity30/Strivers-A2Z-DSA-Sheet
-
-The implementations in this repository are independently written in Python for learning and practice.
+This repository documents an ongoing effort to build a strong foundation in algorithmic problem solving through structured practice and Python implementation.
 
 ---
 
-# 🔗 Useful Resources
+## Support and Feedback
 
-### Striver's A2Z DSA Sheet
+Found a bug, an unclear explanation, or an opportunity to improve a solution?
 
-https://takeuforward.org/dsa/strivers-a2z-sheet-learn-dsa-a-to-z
+Contributions and constructive suggestions are welcome.
 
-### LeetCode
+You can:
 
-https://leetcode.com/
+- Open an issue describing the problem.
+- Suggest an alternative or more efficient approach.
+- Share improvements to explanations or edge-case handling.
+- Fork the repository and experiment with your own implementations.
 
-### Python
-
-https://www.python.org/
-
-### My GitHub
-
-https://github.com/anurag-rvnkr1
+If the repository is useful to your learning, consider giving it a ⭐.
 
 ---
 
-# 👨‍💻 Author
+<p align="center">
+  <strong>Understand the Pattern.</strong><br>
+  <strong>Engineer the Solution.</strong><br>
+  <strong>Master the Fundamentals.</strong>
+</p>
 
-**Anurag**
-
-Cybersecurity & Software Engineering Learner
-
-GitHub:
-
-https://github.com/anurag-rvnkr1
-
----
-
-# ⭐ Support
-
-If this repository helps you with your own DSA preparation, consider giving it a ⭐.
-
-You can also use the repository as a revision guide for:
-
-- Data Structures
-- Algorithms
-- Python
-- Competitive Programming
-- Coding Interviews
-- Technical Interviews
-
----
-
-# 📜 Disclaimer
-
-This repository is maintained for **educational and interview-preparation purposes**.
-
-The original problem statements and A2Z roadmap belong to their respective authors and platforms.
-
-This repository contains Python implementations created for learning, practice, revision, and portfolio purposes.
-
----
-
-<div align="center">
-
-### 🧠 Learn the Pattern.  
-### 💻 Solve the Problem.  
-### 🚀 Build the Skill.
-
-**Striver's A2Z DSA — Python**
-
-</div>
+<p align="center">
+  <sub>Built with Python · Maintained by Anurag Revankar</sub>
+</p>
