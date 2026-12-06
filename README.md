@@ -65,14 +65,8 @@ The repository is organized into numbered topic directories to keep the learning
 Strivers-A2Z-DSA-Python/
 │
 ├── 01_Arrays/
-│   ├── 1_Easy/
-│   ├── 2_Medium/
-│   └── 3_Hard/
 │
 ├── 02_Binary_Search/
-│   ├── 1_Easy/
-│   ├── 2_Medium/
-│   └── 3_Hard/
 │
 ├── 03_Strings/
 │
@@ -95,23 +89,8 @@ Strivers-A2Z-DSA-Python/
 ├── 12_Binary_Search_Trees/
 │
 ├── 13_Graphs/
-│   ├── 1_Learning/
-│   ├── 2_Traversal_Problems/
-│   ├── 3_Topo_Sort_Problems/
-│   ├── 4_Shortest_Path_Problems/
-│   ├── 5_MST_Problems/
-│   └── 6_Other_Algorithms/
 │
 ├── 14_Dynamic_Programming/
-│   ├── 1_Intro_to_DP/
-│   ├── 2_1D_DP/
-│   ├── 3_2D_DP/
-│   ├── 4_DP_on_Subsequences/
-│   ├── 5_DP_on_Strings/
-│   ├── 6_DP_on_Stocks/
-│   ├── 7_DP_on_LIS/
-│   ├── 8_DP_on_Partition/
-│   └── 9_DP_on_Squares/
 │
 └── README.md
 ```
